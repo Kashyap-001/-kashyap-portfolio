@@ -27,11 +27,11 @@ export function Hero() {
         <p className="mb-4 font-mono text-base text-primary">Hi, my name is</p>
         <h1 className="mb-2 text-[clamp(36px,8vw,64px)] font-bold text-brand-heading">Kashyap Patel.</h1>
         <p className="mb-6 text-[clamp(22px,5vw,42px)] text-foreground">
-          Applied AI/ML: building <FlipWords words={TAGLINE_WORDS} />
+          AI product engineer: building <FlipWords words={TAGLINE_WORDS} />
         </p>
         <p className="mb-10 max-w-[540px]">
-          MCA candidate directing AI-assisted builds of real, working software,
-          from a Model Context Protocol server for Odoo to Android BLE accessibility tooling.
+          Software engineer at Jansoft Global, building AI products end to end. On my own time:
+          a Model Context Protocol server for Odoo, a multi-agent software factory, and Android BLE accessibility tooling.
         </p>
 
         <div className="flex flex-wrap items-center gap-6">

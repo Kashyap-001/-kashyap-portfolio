@@ -8,8 +8,8 @@ export function Contact() {
         <p className="mb-2 font-mono text-base text-primary">05. What's Next?</p>
         <h2 className="text-[clamp(28px,6vw,44px)] font-bold text-brand-heading">Get In Touch</h2>
         <p className="mx-auto mt-4 mb-8 max-w-[480px]">
-          I'm looking for entry-level Applied AI/ML, Android, or backend roles. My inbox is always open,
-          whether you have a question or just want to say hi. I'll try my best to get back to you.
+          My inbox is always open, whether you have a question about one of my projects or just want
+          to say hi. I'll try my best to get back to you.
         </p>
         <div className="flex flex-wrap justify-center gap-4">
           <CtaButton href="mailto:kashyap6334@gmail.com">Say Hello</CtaButton>

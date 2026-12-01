@@ -29,7 +29,7 @@ export function AboutFlipCard() {
         >
           <span className="font-mono text-5xl font-bold text-primary">KP</span>
           <p className="text-lg font-bold text-brand-heading">Kashyap Patel</p>
-          <p className="font-mono text-sm text-foreground">Applied AI/ML Engineer</p>
+          <p className="font-mono text-sm text-foreground">AI Product Engineer</p>
         </div>
 
         <div
@@ -37,7 +37,7 @@ export function AboutFlipCard() {
           style={{ backfaceVisibility: 'hidden', transform: 'rotateY(180deg)' }}
         >
           <p className="text-sm text-foreground">
-            MCA candidate, AWS Certified Cloud Practitioner, ships working software solo.
+            Software Engineer at Jansoft Global, AWS Certified Cloud Practitioner, MCA (expected 2027).
           </p>
           <div className="flex items-center gap-4">
             <a href={socialLinks.github} target="_blank" rel="noopener" className="text-primary hover:opacity-80">

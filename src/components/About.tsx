@@ -51,9 +51,10 @@ export function About() {
       <div className="md:grid md:grid-cols-[1fr_280px] md:items-start md:gap-12">
         <RevealOnScroll className="space-y-4">
           <p>
-            I'm an MCA candidate (Semester 3 of 4, expected 2027) and AWS Certified Cloud Practitioner,
-            self-taught across Python, Android, and Odoo/ERP development. I ship working software solo,
-            including a merged pull request on a third-party open-source project.
+            I'm a Software Engineer at Jansoft Global, where I build AI SaaS products and work directly with
+            clients, from the first requirements call to release. Alongside work I'm completing my MCA (expected
+            2027), and I'm an AWS Certified Cloud Practitioner. I'm self-taught across Python, Android, and
+            Odoo/ERP development, and I have a merged pull request on a third-party open-source project.
           </p>
           <HonestyParagraph />
         </RevealOnScroll>
